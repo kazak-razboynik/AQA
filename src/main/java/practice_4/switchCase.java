@@ -26,15 +26,6 @@ public class switchCase {
     }
 
     public static void switch2(int n){
-        /*
-        if (n >= 1 && n <= 5) {
-            System.out.println("цена билета 300 рублей");
-        } else if (n > 5 && n <= 7) {
-            System.out.println("цена билета 450 рублей");
-        } else {
-            System.out.println("Надо было написать число от 1 до 7");
-        }
-         */
         switch (n) {
             case 1:
             case 2:
@@ -88,16 +79,26 @@ public class switchCase {
     }
 
     public static void switch5(int n1, int n2, String str){
-        switch (str) {
-            case "+": System.out.println(n1 + " + " + n2 + " = " + (n1 + n2));
-                break;
-            case "-": System.out.println(n1 + " - " + n2 + " = " + (n1 - n2));
-                break;
-            case "*": System.out.println(n1 + " * " + n2 + " = " + (n1 * n2));
-                break;
-            case "/": System.out.println(n1 + " / " + n2 + " = " + (n1 / n2));
-                break;
-            default: System.out.println("Надо было написать арифметические оператор +, -, * или /");
+
+        if (n2 == 0) {
+            System.out.println("На ноль делить нельзя");
+        } else {
+            switch (str) {
+                case "+":
+                    System.out.println(n1 + " + " + n2 + " = " + (n1 + n2));
+                    break;
+                case "-":
+                    System.out.println(n1 + " - " + n2 + " = " + (n1 - n2));
+                    break;
+                case "*":
+                    System.out.println(n1 + " * " + n2 + " = " + (n1 * n2));
+                    break;
+                case "/":
+                    System.out.println(n1 + " / " + n2 + " = " + (n1 / n2));
+                    break;
+                default:
+                    System.out.println("Надо было написать арифметические оператор +, -, * или /");
+            }
         }
     }
 }

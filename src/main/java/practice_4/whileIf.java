@@ -24,13 +24,10 @@ public class whileIf {
     }
 
     public static void while3(int n){
-        int count = 1;
-        int num = n;
 
-        while (n >= count) {
-            System.out.println(num);
-            count++;
-            num--;
+        while (n >= 1) {
+            System.out.println(n);
+            n--;
         }
     }
 }

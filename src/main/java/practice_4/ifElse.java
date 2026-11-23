@@ -45,7 +45,7 @@ public class ifElse {
     }
 
     public static void ifElse5(int n){
-        if (n > 17 && n < 65) {
+        if (n > 17) {
             System.out.println("Скидка 25%");
         } else if (n > 64) {
             System.out.println("Скидка 30%");

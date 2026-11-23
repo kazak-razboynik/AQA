@@ -16,14 +16,20 @@ import java.util.Scanner;
 public class breakContinue {
     public static void break1(){
         Scanner scanner = new Scanner(System.in);
+
+        int sum = 0;
+        int n;
+
         while(true){
-            int n1 =  scanner.nextInt();
-            int n2 = scanner.nextInt();
-            if (n1 < 0 || n2 < 0){
-                break;
-            } else {
-                int sum = n1 + n2;
+            System.out.println("Напиши положительное число для суммирования. " +
+                    "А если напишешь отрицательное - программа завершится");
+            n = scanner.nextInt();
+            if (n >= 0){
+                sum += n;
                 System.out.println(sum);
+            } else {
+                System.out.println("Пока!");
+                break;
             }
         }
     }
@@ -40,17 +46,18 @@ public class breakContinue {
     public static void break3(){
         Scanner scanner = new Scanner(System.in);
 
-        int count = 0;
         int num;
 
-        while (count <= 5){
-            count++;
+        while (true){
+            System.out.println("Напиши положительное число и я его выведу на экран. " +
+                    "Если напишешь цифру \"0\" - завершу работу");
             num = scanner.nextInt();
 
-            if (num < 0) {
-                continue;
-            } else {
+            if (num > 0) {
                 System.out.println(num);
+            } else if (num == 0){
+                System.out.println("Пока!");
+                break;
             }
         }
     }

@@ -1,15 +1,5 @@
 package practice_3;
-/**
- * Создайте класс GameSettings с полями:
- * static int maxPlayers — общее ограничение игроков
- * final String gameName — название (нельзя менять)
- * int currentPlayers — сколько игроков в игре сейчас
- * Реализуйте конструктор,
- * статический метод setMaxPlayers(int),
- * метод addPlayer() — добавляет 1 игрока,
- * метод printGameStatus() — выводит название, текущее и максимальное количество игроков.
- * В main: создайте 2 игры, измените maxPlayers, добавьте игроков и выведите статус.
- */
+
 public class GameSettings {
     // поля
     static int maxPlayers;
@@ -24,8 +14,8 @@ public class GameSettings {
     }
 
     // метод устанавливающий максимальное кол-во игроков
-    public void setMaxPlayers(int newMaxPlayers){
-        this.maxPlayers = newMaxPlayers;
+    static public void setMaxPlayers(int newMaxPlayers){
+        maxPlayers = newMaxPlayers;
     }
 
     // метод добавляющий 1 игрока к игре

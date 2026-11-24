@@ -1,13 +1,5 @@
 package practice_3;
-/**
- * Создайте класс Library с полями:
- * private String bookTitle
- * protected String author
- * int year (default-доступ)
- * public String category
- * Реализуйте геттеры и сеттеры для всех полей.
- * В другом классе (например, LibraryTest) создайте объект Library и проверьте доступ к полям.
- */
+
 public class Library {
     // поля
     private String bookTitle;

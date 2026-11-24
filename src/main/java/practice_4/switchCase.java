@@ -17,7 +17,7 @@ public class switchCase {
                 break;
             case 6: dayOfWeek = "Суббота";
                 break;
-            case 7: dayOfWeek = "Воскресение";
+            case 7: dayOfWeek = "Воскресенье";
                 break;
             default: dayOfWeek = "Надо было написать число от 1 до 7";
         }
